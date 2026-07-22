@@ -1,0 +1,24 @@
+[
+  {
+    "name": "company-data-lake-prod",
+    "region": "us-east-1",
+    "public_access_block": {
+      "BlockPublicAcls": true, "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true, "RestrictPublicBuckets": true
+    },
+    "has_public_acl_grant": false,
+    "encryption_enabled": true,
+    "versioning_enabled": true
+  },
+  {
+    "name": "company-backups",
+    "region": "us-west-2",
+    "public_access_block": {
+      "BlockPublicAcls": true, "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true, "RestrictPublicBuckets": true
+    },
+    "has_public_acl_grant": false,
+    "encryption_enabled": true,
+    "versioning_enabled": true
+  }
+]

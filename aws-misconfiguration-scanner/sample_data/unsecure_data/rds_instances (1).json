@@ -1,0 +1,4 @@
+[
+  {"db_instance_id": "prod-db", "engine": "postgres", "storage_encrypted": false, "publicly_accessible": true},
+  {"db_instance_id": "staging-db", "engine": "mysql", "storage_encrypted": true, "publicly_accessible": false}
+]

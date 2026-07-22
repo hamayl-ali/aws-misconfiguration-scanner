@@ -1,0 +1,36 @@
+[
+  {
+    "name": "company-public-assets",
+    "region": "us-east-1",
+    "public_access_block": null,
+    "has_public_acl_grant": true,
+    "encryption_enabled": false,
+    "versioning_enabled": false
+  },
+  {
+    "name": "company-app-logs",
+    "region": "us-east-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": false,
+      "RestrictPublicBuckets": false
+    },
+    "has_public_acl_grant": false,
+    "encryption_enabled": false,
+    "versioning_enabled": false
+  },
+  {
+    "name": "company-backups",
+    "region": "us-west-2",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "has_public_acl_grant": false,
+    "encryption_enabled": true,
+    "versioning_enabled": true
+  }
+]

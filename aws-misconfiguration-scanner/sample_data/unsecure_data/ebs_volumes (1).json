@@ -1,0 +1,5 @@
+[
+  {"volume_id": "vol-0a1b2c3d", "availability_zone": "us-east-1a", "encrypted": false, "size_gb": 100},
+  {"volume_id": "vol-1b2c3d4e", "availability_zone": "us-east-1a", "encrypted": true, "size_gb": 50},
+  {"volume_id": "vol-2c3d4e5f", "availability_zone": "us-east-1b", "encrypted": false, "size_gb": 200}
+]

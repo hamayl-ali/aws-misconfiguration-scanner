@@ -1,0 +1,3 @@
+[
+  {"db_instance_id": "prod-db", "engine": "postgres", "storage_encrypted": true, "publicly_accessible": false}
+]

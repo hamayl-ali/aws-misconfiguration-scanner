@@ -1,0 +1,8 @@
+[
+  {
+    "name": "default-trail",
+    "is_multi_region_trail": false,
+    "log_file_validation_enabled": false,
+    "is_logging": true
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "group_id": "sg-0a1b2c3d4e5f",
+    "group_name": "web-servers",
+    "vpc_id": "vpc-0123456789",
+    "ingress_rules": [
+      {"from_port": 22, "to_port": 22, "protocol": "tcp", "cidr_blocks": ["0.0.0.0/0"]},
+      {"from_port": 443, "to_port": 443, "protocol": "tcp", "cidr_blocks": ["0.0.0.0/0"]}
+    ]
+  },
+  {
+    "group_id": "sg-9f8e7d6c5b4a",
+    "group_name": "database-tier",
+    "vpc_id": "vpc-0123456789",
+    "ingress_rules": [
+      {"from_port": 3306, "to_port": 3306, "protocol": "tcp", "cidr_blocks": ["0.0.0.0/0"]}
+    ]
+  },
+  {
+    "group_id": "sg-legacy0001",
+    "group_name": "legacy-allow-all",
+    "vpc_id": "vpc-0123456789",
+    "ingress_rules": [
+      {"from_port": 0, "to_port": 65535, "protocol": "tcp", "cidr_blocks": ["0.0.0.0/0"]}
+    ]
+  }
+]
