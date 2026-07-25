@@ -17,6 +17,10 @@ Supports both **live AWS accounts** and **offline mock account snapshots** for t
 </div>
 
 ---
+## IMPROVED VERSION
+
+The improved version is always in this main branch and older version will be in the other branch.
+
 
 ## 📖 Overview
 
